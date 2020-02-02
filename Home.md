@@ -1,7 +1,7 @@
 # 1. Problem Definition
 
 ### Need statement:
- A new shopping mall has opened in Hubbali is interested to have an innnovative interactive robotic game in their gaming center.Though claw machine was mentioned by the client as an example,she is not very keen on that game machine. 
+ A new shopping mall has opened in Hubbali is interested to have an innnovative interactive robotic game in their gaming center.Though claw machine was mentioned by the client as an example, she is not very keen on that game machine. 
 
 ## 1.1 Question and answer
 | Question|Answer|objective/function/objective|
@@ -22,7 +22,7 @@
 1.Weight of the product|It must be ranging from 3 to 5 kgs.
 2.Installation|It should be easily installable in different areas.
 3.Cost|It must not exceed 4,000 rupees.
-4.Time period of operation|Machine should work fine for atleast 5hrs.
+4.Time period of operation|Machine should work fine for atleast 5 hrs.
 5.Safety|The product should be non-flammable and there should not be any leakage of current.
 
 ## 1.3 Identifying Client's Objectives
