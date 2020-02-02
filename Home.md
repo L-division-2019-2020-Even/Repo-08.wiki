@@ -58,12 +58,11 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 _Step 1_: Prepare a list of design functions
  
 |Sl.No|Function
- |---|---
- 1.|Targets continuously show up in random order in both areas i.e in both players's areas.
+   |---|---
+ 1.|Targets continuously show up in random order in both areas i.e in both players's areas. 
  2.|Targets show up for limited time and then go down.
  3.|Targets must sense the output from the gun if it gets hit and this act will increase the score of the player.
- 4.|If the target does not sense any output from the gun it means that the player has missed the target and it must go 
-    down automatically.
+ 4.| If the target does not sense any output from the gun it means that the player has missed the target and it must go down automatically                                                    
  5.|The game must go on for a particular duration set by the user.
  6.|The game declares winner after completion of game.
 
