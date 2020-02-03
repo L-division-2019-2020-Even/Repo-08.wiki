@@ -6,16 +6,27 @@ The following websites help in manaufacturing of our GAMING MACHINE model:
 •  https://www.youtube.com/watch?v=bzj5Ok59THc [Shooting arduino game]
 
 •  https://www.youtube.com/watch?v=kWFatwq4neY [GTA V shooting range]
+
 •  https://www.youtube.com/watch?v=teDPqTj40mc [Moving targert practice]
+
 •  https://www.youtube.com/watch?v=Jn_6qH0ZAq4 [BB gun Target range DIY]
+
 •  https://www.youtube.com/watch?v=qonspvU43lM [BB Gun Demonstration]
+
 •  https://www.youtube.com/watch?v=PecciHMth4g [LDR demonstration]
+
 •  https://www.youtube.com/watch?v=LN78nzQ2olY [Target movement demo]
+
 •  https://en.wikipedia.org/wiki/BB_gun [BB gun Info]
+
 •  https://www.daisy.com/safety-procedures/ [BB-Gun Safety]
+
 •  http://thecmp.org/wp-content/uploads/BBGunPosters.pdf [BB gun correct usage manual]
+
 •  https://www.alloutdoor.com/2014/12/16/diy-shoot-and-see-targets/ [Targets DIY]
+
 •  https://www.actiontarget.com/tag/homemade-targets/ [Target Material info]
+
 •  https://www.instructables.com/id/Arduino-Timer-Interrupts/ [Arduino Timer]
 
 The components needed for the model:
