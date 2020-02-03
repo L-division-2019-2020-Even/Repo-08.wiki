@@ -18,26 +18,25 @@ The components needed for the model:
 • LED /Laser gun :This component is required to hit the targets by the client (player).It may include the output in the form of the laser light or LED. The player need to hit the target through the output produced by the gun. 
 • Sensors : Needed to sense the output produced by the gun it may be of the form light or vibration. As soon the target is being successfully hit it should go down immediately.
 • Motors : Motors are used to lift the targets up and down continuously at a particular time. Also from the speed of the motors the difficulty level of the game can be controlled.  
-• LED Display : Used to display the points scored by the either players after every successful hit to target.
-
-Sl. No.
+• LED Display : Used to display the points scored by the either players after every successful hit to target
 	
-Components or Parts used	
+Components or Parts(Electronics/Mechanical)  used	
 Mechanism/working Principle Identified	
-Links
-	
-Electronics	
-Mechanical 		
-1	Laser/LED Gun	A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.	https://www.toppr.com/bytes/principles-of-led/
+		
+1	Laser/LED Gun:
+A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
+Link : https://www.toppr.com/bytes/principles-of-led/
 
-2	Sensors 	The emitter is an IR LED and the detector is an IR photodiode. The IR phototdiode is sensitive to the IR light emitted by an IR LED. The photo-diode's resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor.	https://www.electronicsforu.com/resources/learn-electronics/ir-led-infrared-sensor-basics
+2	Sensors :
+The emitter is an IR LED and the detector is an IR photodiode. The IR phototdiode is sensitive to the IR light emitted by an IR LED. The photo-diode's resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor.	
+Link : https://www.electronicsforu.com/resources/learn-electronics/ir-led-infrared-sensor-basics
 
-3	Motors 	 It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
+3	Motors : 
+It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
+Link : https://circuitglobe.com/working-principle-of-a-dc-motor.html
 
-
-	https://circuitglobe.com/working-principle-of-a-dc-motor.html
-
-4	LED Display	A LED display is a flat panel display  that uses an array of light emitting diodes as pixels for a video display.	https://en.wikipedia.org/wiki/LED_display
+4	LED Display -
+A LED display is a flat panel display  that uses an array of light emitting diodes as pixels for a video display.	Link : https://en.wikipedia.org/wiki/LED_display
 
 
 The possible direct solutions for our need statemet:
