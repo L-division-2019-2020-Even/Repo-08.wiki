@@ -39,13 +39,10 @@ The components needed for the model:
  
 • LED Display : Used to display the points scored by the either players after every successful hit to target.
 	
-|Sl.No|Components or Parts used|
-Mechanism/working Principle Identified|Links|
-
+|Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links|
+|--|---|---|---|
 		
-1	Laser/LED Gun:
-A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
-Link : https://www.toppr.com/bytes/principles-of-led/
+|1|Laser/LED Gun|A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons| https://www.toppr.com/bytes/principles-of-led/|
 
 2	Sensors :
 The emitter is an IR LED and the detector is an IR photodiode. The IR phototdiode is sensitive to the IR light emitted by an IR LED. The photo-diode's resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor.	
