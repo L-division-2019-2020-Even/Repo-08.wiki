@@ -1,4 +1,4 @@
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/gaming%20machines_2.png)PERTINENT INFORMATION:
+PERTINENT INFORMATION:
 We got the inspiration for this 2-Player shooting game from Shooting range . In a shooting range people hit moving targets at different distances with a gun. We wanted to translate this to a small scale gaming machine, so we took the base mechanics of the shooting range and applied it to our gaming machine.
 
 The following websites help in manaufacturing of our GAMING MACHINE model:
@@ -54,7 +54,7 @@ The possible direct solutions for our need statemet:
 
 These are the ready-made machines can be bought from the online stores easily. But it’s not cost effective. 
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/gaming%20machines.png)
-https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/gaming%20machines_2.png
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/gaming%20machines_2.png)
  
  
 
