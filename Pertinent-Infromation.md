@@ -42,18 +42,13 @@ The components needed for the model:
 |Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links|
 |--|---|---|---|
 		
-|1|Laser/LED Gun|A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons| https://www.toppr.com/bytes/principles-of-led/|
+|1|Laser/LED Gun|A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons| https://www.toppr.com/bytes/principles-of-led/ |
 
-2	Sensors :
-The emitter is an IR LED and the detector is an IR photodiode. The IR phototdiode is sensitive to the IR light emitted by an IR LED. The photo-diode's resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor.	
-Link : https://www.electronicsforu.com/resources/learn-electronics/ir-led-infrared-sensor-basics
+|2|	Sensors |The emitter is an IR LED and the detector is an IR photodiode. The IR phototdiode is sensitive to the IR light emitted by an IR LED. The photo-diode's resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor| https://www.electronicsforu.com/resources/learn-electronics/ir-led-infrared-sensor-basics |
 
-3	Motors : 
-It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
-Link : https://circuitglobe.com/working-principle-of-a-dc-motor.html
+|3|	Motors |It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force|https://circuitglobe.com/working-principle-of-a-dc-motor.html |
 
-4	LED Display -
-A LED display is a flat panel display  that uses an array of light emitting diodes as pixels for a video display.	Link : https://en.wikipedia.org/wiki/LED_display
+|4|	LED Display |A LED display is a flat panel display  that uses an array of light emitting diodes as pixels for a video display|https://en.wikipedia.org/wiki/LED_display |
 
 
 The possible direct solutions for our need statemet:
