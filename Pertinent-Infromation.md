@@ -1,8 +1,10 @@
 PERTINENT INFORMATION:
 We got the inspiration for this 2-Player shooting game from Shooting range . In a shooting range people hit moving targets at different distances with a gun. We wanted to translate this to a small scale gaming machine, so we took the base mechanics of the shooting range and applied it to our gaming machine.
+
 The following websites help in manaufacturing of our GAMING MACHINE model:
+
 •  https://www.youtube.com/watch?v=bzj5Ok59THc [Shooting arduino game]
-• https://www.youtube.com/watch?v=kWFatwq4neY [GTA V shooting range]
+•  https://www.youtube.com/watch?v=kWFatwq4neY [GTA V shooting range]
 •  https://www.youtube.com/watch?v=teDPqTj40mc [Moving targert practice]
 •  https://www.youtube.com/watch?v=Jn_6qH0ZAq4 [BB gun Target range DIY]
 •  https://www.youtube.com/watch?v=qonspvU43lM [BB Gun Demonstration]
@@ -14,14 +16,18 @@ The following websites help in manaufacturing of our GAMING MACHINE model:
 •  https://www.alloutdoor.com/2014/12/16/diy-shoot-and-see-targets/ [Targets DIY]
 •  https://www.actiontarget.com/tag/homemade-targets/ [Target Material info]
 •  https://www.instructables.com/id/Arduino-Timer-Interrupts/ [Arduino Timer]
+
 The components needed for the model:
-• LED /Laser gun :This component is required to hit the targets by the client (player).It may include the output in the form of the laser light or LED. The player need to hit the target through the output produced by the gun. 
+
+• LED /Laser gun :This component is required to hit the targets by the client (player).It may include the output in the form of the laser light or LED. The player need to hit the target through the output produced by the gun.
+ 
 • Sensors : Needed to sense the output produced by the gun it may be of the form light or vibration. As soon the target is being successfully hit it should go down immediately.
-• Motors : Motors are used to lift the targets up and down continuously at a particular time. Also from the speed of the motors the difficulty level of the game can be controlled.  
-• LED Display : Used to display the points scored by the either players after every successful hit to target
+
+• Motors : Motors are used to lift the targets up and down continuously at a particular time. Also from the speed of the motors the difficulty level of the game can be controlled. 
+ 
+• LED Display : Used to display the points scored by the either players after every successful hit to target.
 	
-Components or Parts(Electronics/Mechanical)  used	
-Mechanism/working Principle Identified	
+Components or Parts(Electronics/Mechanical)  used and Mechanism/working Principle Identified-	
 		
 1	Laser/LED Gun:
 A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
@@ -40,6 +46,7 @@ A LED display is a flat panel display  that uses an array of light emitting diod
 
 
 The possible direct solutions for our need statemet:
+
 • Direct shopping of gaming machines from the market which will be of high cost.
 • Purchasing the gaming machines from the online stores.
 
