@@ -4,6 +4,7 @@ We got the inspiration for this 2-Player shooting game from Shooting range . In 
 The following websites help in manaufacturing of our GAMING MACHINE model:
 
 •  https://www.youtube.com/watch?v=bzj5Ok59THc [Shooting arduino game]
+
 •  https://www.youtube.com/watch?v=kWFatwq4neY [GTA V shooting range]
 •  https://www.youtube.com/watch?v=teDPqTj40mc [Moving targert practice]
 •  https://www.youtube.com/watch?v=Jn_6qH0ZAq4 [BB gun Target range DIY]
