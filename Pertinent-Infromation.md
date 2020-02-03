@@ -39,7 +39,9 @@ The components needed for the model:
  
 • LED Display : Used to display the points scored by the either players after every successful hit to target.
 	
-Components or Parts(Electronics/Mechanical)  used and Mechanism/working Principle Identified-	
+|Sl.No|Components or Parts used|
+Mechanism/working Principle Identified|Links|
+
 		
 1	Laser/LED Gun:
 A light-emitting diode is two- lead semiconductor light source. It is a p-n junction diode that emits light when  activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
