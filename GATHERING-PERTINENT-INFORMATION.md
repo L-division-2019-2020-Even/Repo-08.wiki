@@ -1,7 +1,7 @@
-PERTINENT INFORMATION:
+# PERTINENT INFORMATION:
 We got the inspiration for this 2-Player shooting game from Shooting range . In a shooting range people hit moving targets at different distances with a gun. We wanted to translate this to a small scale gaming machine, so we took the base mechanics of the shooting range and applied it to our gaming machine.
 
-The following websites help in manaufacturing of our GAMING MACHINE model:
+### The following websites help in manaufacturing of our GAMING MACHINE model:
 
 •  https://www.youtube.com/watch?v=bzj5Ok59THc [Shooting arduino game]
 
@@ -29,7 +29,7 @@ The following websites help in manaufacturing of our GAMING MACHINE model:
 
 •  https://www.instructables.com/id/Arduino-Timer-Interrupts/ [Arduino Timer]
 
-The components needed for the model:
+### The components needed for the model:
 
 • LED /Laser gun :This component is required to hit the targets by the client (player).It may include the output in the form of the laser light or LED. The player need to hit the target through the output produced by the gun.
  
@@ -47,7 +47,7 @@ The components needed for the model:
 |4|	LED Display |A LED display is a flat panel display  that uses an array of light emitting diodes as pixels for a video display|https://en.wikipedia.org/wiki/LED_display |
 
 
-The possible direct solutions for our need statemet:
+### The possible direct solutions for our need statemet:
 
 • Direct shopping of gaming machines from the market which will be of high cost.
 • Purchasing the gaming machines from the online stores.
@@ -58,4 +58,4 @@ These are the ready-made machines can be bought from the online stores easily. B
  
  
 
-Cost: The estimated cost is 4,000.
+### Cost: The estimated cost is 4,000.
