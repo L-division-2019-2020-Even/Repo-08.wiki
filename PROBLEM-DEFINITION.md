@@ -1,12 +1,12 @@
 # 1. Problem Definition
 
 ### Need statement:
- A new shopping mall has opened in Hubbali is interested to have an innnovative interactive robotic game in their gaming center.Though claw machine was mentioned by the client as an example, she is not very keen on that game machine. 
+ A new shopping mall has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center.Though claw machine was mentioned by the client as an example, she is not very keen on that game machine. 
 
 ## 1.1 Question and answer
 | Question|Answer|objective/function/objective|
 |---|---|---
-1)What are the dimensions of the machine?|Dimensions:3x1.5x1.5 |Constraint
+1)What are the dimensions of the machine?| Dimensions:3x1.5x1.5 |Constraint
 2)Is the product automatic or manual?|The product is semi-automatic|Objective
 3)Is the product portable or not?|It's fixed|Objective
 4)How many players are needed to play the game?|2 players|Constraint
@@ -75,12 +75,18 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 
 |Sl.No|Functions
    |---|---
- 1.|Targets continuously show up in random order in both areas i.e in both players's areas. 
- 2.|Targets show up for limited time and then go down.
- 3.|Targets must sense the output from the gun if it gets hit and this act will increase the score of the player.
- 4.| If the target does not sense any output from the gun it means that the player has missed the target and it must go down automatically                                                    
- 5.|The game must go on for a particular duration set by the user.
- 6.|The game declares winner after completion of game.
+ 1.|Set the game timing in seconds.
+ 2.|Hold the guns.
+ 3.|Start the timing.
+ 4.|Targets starts their movement.
+ 5.|Targets show up for limited time and then go down.                                                 
+ 6.|Hit the targets.
+ 7.|Targets must sense the output from the gun.
+ 8.|Increase in number of points of each player after each successful hit.
+ 9.|The game must go on for a particular duration set by the user.
+10.|The game declares winner after completion of time.
+11.|Player with the highest score will be the winner.
+
 
 ## 2.2 Function Tree
 
