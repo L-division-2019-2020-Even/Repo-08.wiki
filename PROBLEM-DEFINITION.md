@@ -70,7 +70,9 @@ _Step 1_: Prepare a list of design functions
 Design and develop a semi-automatic shooting game, it must be fixed,user-interactive and entertaining. It must be a 2 player game, the gaming machine dimensions must not exceed 3x1.5x1.5ft, cost should be within 4,000 rupees and it must work fine for minimum 5 hrs. The machine should calculate points after hitting the target of each player and declare the winner of the game. 
 
 # 2. Conceptual Design and Product Architecture
+
 ## 2.1 Establishing Functions
+
 |Sl.No|Functions
    |---|---
  1.|Targets continuously show up in random order in both areas i.e in both players's areas. 
@@ -80,9 +82,20 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
  5.|The game must go on for a particular duration set by the user.
  6.|The game declares winner after completion of game.
 
-FUNCTION CHART
+2.2 FUNCTION TREE
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/function%20chart%20(2).png)
+
+2.3.1 FUNCIONS IDENTIFIED
+
+1.Target
+
+2.Arena
+
+3.Game Play
+
+4.Indicator
+
 
 MORPHOLOGICAL CHART
 
