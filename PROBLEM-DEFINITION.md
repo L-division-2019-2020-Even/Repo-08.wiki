@@ -92,6 +92,9 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/function%20chart%20(2).png)
 
+## 2.3 Function Clustering
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(15).png)
+
 ## 2.3.1 Subsystem identified
 
 1.Target
