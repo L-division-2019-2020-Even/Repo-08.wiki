@@ -67,7 +67,7 @@ _Step 1_: Prepare a list of design functions
  6.|The game declares winner after completion of game.
 
 ### Problem Definition 1.3 :
-Design and develop a semi-automatic shooting game, it must be fixed,user-interactive and entertaining. It must be a 2 player game, the gaming machine dimensions must not exceed 3x1.5x1.5ft, cost should be within 4,000 rupees and it must work fine for minimum 5 hrs. The machine should calculate points after hitting the target of each player and declare the winner of the game. 
+Design and develop a semi-automatic shooting game, it must be fixed,user-interactive and entertaining. It must be a 2 player game, the gaming machine dimensions must not exceed 3x1.5x1.5ft, cost should be within 4,000 rupees and it must work fine for minimum 5 hours. The machine should calculate points after hitting the target of each player and declare the winner of the game. 
 
 # 2. Conceptual Design and Product Architecture
 
