@@ -14,7 +14,7 @@
 Automaticity|-|Datum|+|++
 Safety|+|Datum|0|+
 User Interaction|-|Datum|0|+
-Cost|+|Datum|0|++
+Cost|+|Datum|+|++
 + Score|26|0|14|42
 - Score|15|0|0|0
 Total|11|0|14|42
