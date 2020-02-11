@@ -111,10 +111,27 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_1.png)
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_2.png)
 
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_143947.jpg)
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144041.jpg)
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144129.jpg)
+## Concept Generation
+
+### 2.5.1 Concept 1
+
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144235.jpg)
+
+### 2.5.1 Concept 2
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144129.jpg)
+
+### 2.5.1 Concept 3
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144041.jpg)
+
+### 2.5.1 Concept 4
+
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_143947.jpg)
+
+
+
                                                  
                  
                   
