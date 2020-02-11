@@ -19,4 +19,15 @@ Cost|+|Datum|+|++
 -Score|15|0|0|0
 Total|11|0|14|42
 
+### 2.6.3 
+|Concepts|Objectives|Given Score|Justification
+|---|---|---|---
+Concept 1|||
+|Automaticity|-|There is usage of guns manually.
+|Safety|+|It is much safer than the Datum.
+|User Interaction|-|It is not user friendly as there is no usage of any joysticks.
+|Cost|+|It is less costlier than Datum.
+
+
+
 
