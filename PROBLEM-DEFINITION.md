@@ -90,7 +90,7 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 
 ## 2.2 Function Tree
 
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/function%20chart%20(2).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chat_function.png)
 
 ## 2.3 Function Clustering
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/clustering.png)
