@@ -22,22 +22,22 @@ Total|11|0|14|42
 ### 2.6.3 
 |Concepts|Objectives|Given Score|Justification
 |---|---|---|---
-****Concept 1|||
+|#Concept 1|||
 ||Automaticity|-|There is usage of guns manually.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
 ||Cost|+|It is less costlier than Datum.
-****Concept 2|||
+|Concept 2|||
 ||Automaticity|Datum|It works fine with less user input.
 ||Safety|Datum|It is not safe if the shots fired from the BB gun hits any human.
 ||User Interaction|Datum|It is user friendly.
 ||Cost|Datum|It is very much costly due to the usage of display screens.
-****Concept 3|||
+|Concept 3|||
 ||Automaticity|+|It works fine with less user input and there is movement both upwards-downwards and sideways.
 ||Safety|0|It is not safe if the laser fired from the laser gun hits any human for a short period of time.
 ||User Interaction|0|It is user friendly.
 ||Cost|+|It is less costlier than Datum.
-###Concept 4|||
+|Concept 4|||
 ||Automaticity|-|There is usage of guns manually.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
