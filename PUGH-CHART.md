@@ -43,6 +43,9 @@ Total|11|0|14|42
 ||User Interaction|+|It is much more user friendly as there is usage of joysticks.
 ||Cost|++|It is very less costlier than Datum as the guns used here are self created.
 
+### 2.6.4 Selected Design
+
+
 
 
 
