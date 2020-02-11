@@ -1,4 +1,4 @@
-****# 2.6 Concept Selection
+# 2.6 Concept Selection
 
 ### 2.6.1 Weightage to objective
 |SI No.|Objectives|Weightages
@@ -22,7 +22,7 @@ Total|11|0|14|42
 ### 2.6.3 
 |Concepts|Objectives|Given Score|Justification
 |---|---|---|---
-|#Concept 1|||
+|###Concept 1|||
 ||Automaticity|-|There is usage of guns manually.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
