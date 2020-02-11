@@ -109,6 +109,7 @@ Design and develop a semi-automatic shooting game, it must be fixed,user-interac
 ## 2.4 Morphological Chart
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_1.png)
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_2.png)
 
 
                                                  
