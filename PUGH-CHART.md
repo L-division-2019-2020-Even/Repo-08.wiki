@@ -38,7 +38,7 @@ Total|11|0|14|42
 ||User Interaction|0|It is user friendly.
 ||Cost|+|It is less costlier than Datum.
 |Concept 4|||
-||Automaticity|++|It works fine with less user input and there is usage of conveyor belt.
+||Automaticity|++|It works fine with less user input and there is usage of servo motor and conveyor belt.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|+|It is much more user friendly as there is usage of joysticks.
 ||Cost|++|It is very less costlier than Datum as the guns used here are self created.
