@@ -1,3 +1,63 @@
+# 2. Conceptual Design and Product Architecture
+
+## 2.1 Establishing Functions
+
+|Sl.No|Functions
+   |---|---
+ 1.|Set the game timing in seconds.
+ 2.|Hold the guns.
+ 3.|Start the timing.
+ 4.|Targets starts their movement.
+ 5.|Targets show up for limited time and then go down.                                                 
+ 6.|Hit the targets.
+ 7.|Targets must sense the output from the gun.
+ 8.|Increase in number of points of each player after each successful hit.
+ 9.|The game must go on for a particular duration set by the user.
+10.|The game declares winner after completion of time.
+11.|Player with the highest score will be the winner.
+
+
+## 2.2 Function Tree
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chat_function.png)
+
+## 2.3 Function Clustering
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/clustering.png)
+
+## 2.3.1 Subsystem identified
+
+1.Target
+
+2.Arena
+
+3.Game Play
+
+4.Indicator
+
+
+## 2.4 Morphological Chart
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_1.png)
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/chart_morph_2.png)
+
+## Concept Generation
+
+### 2.5.1 Concept 1
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144235.jpg)
+
+### 2.5.1 Concept 2
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144129.jpg)
+
+### 2.5.1 Concept 3
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_144041.jpg)
+
+### 2.5.1 Concept 4
+
+
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/IMG_20200211_143947.jpg)
 # 2.6 Concept Selection
 
 ### 2.6.1 Weightage to objective
