@@ -1,4 +1,4 @@
-# 2.6 Concept Selection
+****# 2.6 Concept Selection
 
 ### 2.6.1 Weightage to objective
 |SI No.|Objectives|Weightages
@@ -37,7 +37,7 @@ Total|11|0|14|42
 ||Safety|0|It is not safe if the laser fired from the laser gun hits any human for a short period of time.
 ||User Interaction|0|It is user friendly.
 ||Cost|+|It is less costlier than Datum.
-****Concept 4|||
+###Concept 4|||
 ||Automaticity|-|There is usage of guns manually.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
