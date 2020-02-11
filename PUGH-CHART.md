@@ -19,7 +19,7 @@ Cost|+|Datum|+|++
 -Score|15|0|0|0
 Total|11|0|14|42
 
-### 2.6.3 
+### 2.6.3 Justification
 |Concepts|Objectives|Given Score|Justification
 |---|---|---|---
 |Concept 1|||
@@ -41,7 +41,7 @@ Total|11|0|14|42
 ||Automaticity|++|It works fine with less user input and there is usage of conveyor belt.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|+|It is much more user friendly as there is usage of joysticks.
-||Cost|++|It is very less costlier than Datum as the guns used here will be self created.
+||Cost|++|It is very less costlier than Datum as the guns used here are self created.
 
 
 
