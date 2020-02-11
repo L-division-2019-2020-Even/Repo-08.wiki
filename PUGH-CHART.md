@@ -22,7 +22,7 @@ Total|11|0|14|42
 ### 2.6.3 
 |Concepts|Objectives|Given Score|Justification
 |---|---|---|---
-|****Concept 1|||
+|Concept 1|||
 ||Automaticity|-|There is usage of guns manually.
 ||Safety|+|It is much safer than the Datum.
 ||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
@@ -38,10 +38,10 @@ Total|11|0|14|42
 ||User Interaction|0|It is user friendly.
 ||Cost|+|It is less costlier than Datum.
 |Concept 4|||
-||Automaticity|-|There is usage of guns manually.
+||Automaticity|++|It works fine with less user input and there is usage of conveyor belt.
 ||Safety|+|It is much safer than the Datum.
-||User Interaction|-|It is not user friendly as there is no usage of any joysticks.
-||Cost|+|It is less costlier than Datum.
+||User Interaction|+|It is much more user friendly as there is usage of joysticks.
+||Cost|++|It is very less costlier than Datum as the guns used here will be self created.
 
 
 
