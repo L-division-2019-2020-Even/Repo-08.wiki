@@ -4,7 +4,7 @@
  A new shopping mall has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center.Though claw machine was mentioned by the client as an example, she is not very keen on that game machine. 
 
 ## 1.1 Question and answer
-| Question|Answer|Objective/Function/Constraint|
+|Question|Answer|Objective/Function/Constraint|
 |---|---|---
 1)What are the dimensions of the machine?| Dimensions:3x1.5x1.5 |Constraint
 2)Is the product automatic or manual?|The product is semi-automatic|Objective
