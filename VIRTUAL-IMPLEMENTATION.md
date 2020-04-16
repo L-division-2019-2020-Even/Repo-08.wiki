@@ -1,7 +1,7 @@
 ### a. 3D MODEL:
 ![](c)
 
-### b. Circuit Diagrams :
+### b. Circuit Diagrams:
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(33).png) 
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(32).png)
@@ -9,10 +9,7 @@
 ### c. Flowchart:
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(25).png)
 
-### Subsystem Interactions:
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(31).png)
-
-### Bill of Materials
+### d. Bill of Materials:
 |SI No.|Part Name|Material|Specifications|Quantity|Fabrication Process if needed|
 |---|---|---|---|---|---
 1|Servo Motors|-|4 kg-cm,90 degrees|10|-
@@ -28,4 +25,7 @@
 11|Dense Foam Sheet|Foam|90*25 cm,25*8 cm|8|Cutting
 12|Adapter|-|12 V|1|-
 13|Motor Driver|-|L298N|2|-
+
+### Subsystem Interactions:
+![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(31).png)
 
