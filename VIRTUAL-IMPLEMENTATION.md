@@ -29,6 +29,21 @@
 12|Adapter|-|12 V|1|-
 13|Motor Driver|-|L298N|2|-
 
+### e. BOM(Bill od material)OF THE SYSTEM 
+Motor Sizing : 
+ 1. Targets :
+mass of the each target =50 gm (0.05kg)
+no of targets =10
+total mass of the targets =50 *10=500gms(0.5kg)
+Weight of the targets = 0.5*9.8=4.9 kg
+torque =force * radius    
+(radius= 0.5 cm)
+torqe  =4.9 * 0.5=2.45 kgcm
+
+
+ 
+
+
 ### Subsystem Interactions:
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(31).png)
 
