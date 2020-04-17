@@ -31,13 +31,21 @@
 
 ### e. BOM(Bill od material)OF THE SYSTEM 
 Motor Sizing : 
+
  1. Targets :
+
 mass of the each target =50 gm (0.05kg)
+
 no of targets =10
+
 total mass of the targets =50 *10=500gms(0.5kg)
+
 Weight of the targets = 0.5*9.8=4.9 kg
-torque =force * radius    
+
+torque =force * radius
+    
 (radius= 0.5 cm)
+
 torqe  =4.9 * 0.5=2.45 kgcm
 
 
