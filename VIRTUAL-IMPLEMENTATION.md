@@ -29,16 +29,16 @@
 12|Adapter|-|12 V|1|-
 13|Motor Driver|-|L298N|2|-
 
-### e. BOM(Bill od material)OF THE SYSTEM 
+### e. BOM (Bill of material)OF THE SYSTEM 
 Motor Sizing : 
 
- 1. Targets :
+1. Targets :
 
-mass of the each target =50 gm (0.05kg)
+mass of the each target =50 gm (0.05 kg)
 
 no of targets =10
 
-total mass of the targets =50 *10=500gms(0.5kg)
+total mass of the targets =50 *10=500 gms (0.5 kg)
 
 Weight of the targets = 0.5*9.8=4.9 kg
 
@@ -46,12 +46,31 @@ torque =force * radius
     
 (radius= 0.5 cm)
 
-torqe  =4.9 * 0.5=2.45 kgcm
+torque  =4.9 * 0.5=2.45 kgcm
+ 
+X-Plotters :
 
+mass (m)= 0.3 kg
+
+weight = 0.3 * 9.8=2.94
+
+radius = 2 cms
+
+torque = 2.94 * 2 =5.88 kgcm
+
+BATTERY SIZING :
+
+LOAD CURRENT : 300mA
+
+MOTORS USED : 2 
+
+TOTAL LOAD CURRENT : 600mA
+
+TIME PERIOD : 3Hrs
+
+BATTERY CAPACITY=TOTAL LOAD CURRENT * TIME PERIOD =600*2= 1200mAh
 
  
-
-
 ### Subsystem Interactions:
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(31).png)
 
