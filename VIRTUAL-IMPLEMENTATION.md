@@ -61,15 +61,15 @@ torque = 2.94 * 2 =5.88 kgcm
 
 Battery Sizing :
 
-LOAD CURRENT : 300mA
+Load Current : 300mA
 
-MOTORS USED : 2 
+Motors used : 2 
 
-TOTAL LOAD CURRENT : 600mA
+Total Load Current : 600mA
 
-TIME PERIOD : 3Hrs
+Time Period : 3Hrs
 
-BATTERY CAPACITY=TOTAL LOAD CURRENT * TIME PERIOD =600*2= 1200mAh
+Battery Capacity = Total Load Current * Time Period = 600*2 = 1200mAh
 
  
 ### Subsystem Interactions:
