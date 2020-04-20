@@ -13,7 +13,7 @@
 ### c. Flowchart:
 ![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(25).png)
 
-### d. Bill of Materials:
+### d. Bill of Material:
 |SI No.|Part Name|Material|Specifications|Quantity|Fabrication Process if needed|
 |---|---|---|---|---|---
 1|Servo Motors|-|4 kg-cm,90 degrees|10|-
@@ -30,10 +30,10 @@
 12|Adapter|-|12 V|1|-
 13|Motor Driver|-|L298N|2|-
 
-### e. BOM (Bill of material)OF THE SYSTEM 
+### e. Motor sizing and Battery sizing:
 Motor Sizing : 
 
-1. Targets :
+Targets :
 
 mass of the each target =50 gm (0.05 kg)
 
@@ -59,7 +59,7 @@ radius = 2 cms
 
 torque = 2.94 * 2 =5.88 kgcm
 
-BATTERY SIZING :
+Battery Sizing :
 
 LOAD CURRENT : 300mA
 
