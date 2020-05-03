@@ -72,6 +72,4 @@ Time Period : 3Hrs
 Battery Capacity = Total Load Current * Time Period = 600*2 = 1200mAh
 
  
-### Subsystem Interactions:
-![](https://github.com/L-division-2019-2020-Even/Repo-08/blob/master/Screenshot%20(31).png)
 
